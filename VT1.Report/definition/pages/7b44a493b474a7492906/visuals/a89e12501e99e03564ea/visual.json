@@ -1,16 +1,16 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.17.0/schema.json",
-  "name": "19cc7962ebdc50924871",
+  "name": "a89e12501e99e03564ea",
   "position": {
-    "x": 10,
-    "y": 290,
-    "z": 1,
+    "x": 300,
+    "y": 20,
+    "z": 2,
     "height": 280,
     "width": 280,
-    "tabOrder": 1
+    "tabOrder": 2
   },
   "visual": {
-    "visualType": "stackedAreaChart",
+    "visualType": "hundredPercentStackedAreaChart",
     "drillFilterOtherVisuals": true
   }
 }
