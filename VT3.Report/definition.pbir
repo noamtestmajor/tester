@@ -3,7 +3,7 @@
   "version": "4.0",
   "datasetReference": {
     "byPath": {
-      "path": "../VP2S.SemanticModel"
+      "path": "../VT3S.SemanticModel"
     }
   }
 }

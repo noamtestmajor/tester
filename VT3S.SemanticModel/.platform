@@ -1,11 +1,11 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
   "metadata": {
-    "type": "Report",
-    "displayName": "apppopp"
+    "type": "SemanticModel",
+    "displayName": "VT3S"
   },
   "config": {
     "version": "2.0",
-    "logicalId": "9432113a-9e2b-a1ee-4775-09c1d83c5d21"
+    "logicalId": "594d34fb-2909-8682-414f-84d156b37812"
   }
 }

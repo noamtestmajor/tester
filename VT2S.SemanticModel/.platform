@@ -1,11 +1,11 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
   "metadata": {
-    "type": "Report",
-    "displayName": "VP4"
+    "type": "SemanticModel",
+    "displayName": "VT2S"
   },
   "config": {
     "version": "2.0",
-    "logicalId": "241ed7e7-4496-b530-47e4-da48bb97e5f4"
+    "logicalId": "aaf85e56-d391-8df6-4a34-637b1ef8bdf7"
   }
 }
